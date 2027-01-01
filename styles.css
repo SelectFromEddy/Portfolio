@@ -1618,3 +1618,259 @@ hr {
 
     width: 100%;
 }
+/* ==========================================
+   DESKTOP RESPONSIVE LAYOUT FIX
+   Preserves existing colors and design
+========================================== */
+
+/* Prevent accidental horizontal overflow */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+/* Make images responsive */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Main website container */
+
+.hero-wrapper {
+    width: calc(100% - 40px);
+    max-width: 1300px;
+    margin: 30px auto;
+}
+
+/* ==========================================
+   DESKTOP SCREENS
+========================================== */
+
+@media (min-width: 901px) {
+
+    /* Navigation */
+
+    .navbar {
+        padding: 22px clamp(20px, 3vw, 45px);
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: clamp(15px, 2vw, 35px);
+    }
+
+    /* Hero layout */
+
+    .hero {
+        display: grid;
+        grid-template-columns:
+            minmax(0, 1.3fr)
+            minmax(240px, 0.8fr);
+
+        align-items: center;
+
+        gap: clamp(20px, 3vw, 50px);
+
+        padding:
+            clamp(35px, 4vw, 65px)
+            clamp(25px, 4vw, 60px);
+    }
+
+    /* Headline */
+
+    .hero h1 {
+        font-size: clamp(2.5rem, 3.8vw, 4rem);
+        line-height: 1.1;
+        letter-spacing: -1.5px;
+    }
+
+    /* Description */
+
+    .hero p {
+        font-size: 1rem;
+        line-height: 1.7;
+        max-width: 600px;
+    }
+
+    /* Profile image */
+
+    .hero-image {
+        width: 100%;
+        max-width: 350px;
+        min-width: 0;
+        margin: 0 auto;
+    }
+
+    .hero-image img {
+        display: block;
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    /* Hero buttons */
+
+    .hero-buttons {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .hero-buttons a {
+        width: auto;
+        min-width: 180px;
+        max-width: 100%;
+    }
+
+    /* Main sections */
+
+    .home-section {
+        width: calc(100% - 40px);
+        max-width: 1200px;
+        margin: 80px auto;
+        padding: 0 20px;
+    }
+
+    /* Specialty cards */
+
+    .stats {
+        width: calc(100% - 40px);
+        max-width: 1200px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .stat {
+        padding: 25px 18px;
+    }
+
+    .stat h2 {
+        font-size: 1.2rem;
+    }
+
+    /* Data Stack */
+
+    .stack-grid {
+        grid-template-columns:
+            repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    /* Technical Skills */
+
+    .skills-grid-home {
+        grid-template-columns:
+            repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    /* Workflow */
+
+    .workflow-grid {
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .workflow-card {
+        padding: 25px 18px;
+    }
+
+    /* Currently Building */
+
+    .current-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    /* Contact */
+
+    .contact-grid {
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* ==========================================
+   SMALL DESKTOP / LAPTOP
+   901px - 1199px
+========================================== */
+
+@media (min-width: 901px) and (max-width: 1199px) {
+
+    .hero {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(220px, 0.7fr);
+
+        gap: 25px;
+        padding: 40px 30px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.3rem, 3.5vw, 3.2rem);
+    }
+
+    .hero-image {
+        max-width: 280px;
+    }
+
+    .hero-image img {
+        max-width: 280px;
+    }
+
+    .hero-buttons a {
+        min-width: 150px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .workflow-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ==========================================
+   TABLET AND MOBILE
+========================================== */
+
+@media (max-width: 900px) {
+
+    .hero-wrapper {
+        width: calc(100% - 30px);
+        margin: 15px auto;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .home-section {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .stats {
+        width: 100%;
+    }
+}
+
