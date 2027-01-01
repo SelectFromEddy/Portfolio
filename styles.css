@@ -4,8 +4,8 @@
 
 :root {
     --bg: #ffffff;
-    --surface: #f9fafb;
-    --surface-hover: #f3f4f6;
+    --surface: #ffffff;
+    --surface-hover: #ffffff;
     --text: #111827;
     --muted: #4b5563;
     --border: #e5e7eb;
@@ -14,7 +14,6 @@
     --blue: #0369a1;
     --shadow: rgba(17, 24, 39, 0.08);
 }
-
 * {
     margin: 0;
     padding: 0;
