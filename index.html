@@ -112,6 +112,369 @@
 
 </section>
 
+    <section class="home-section" id="featured-projects" aria-labelledby="featured-projects-heading">
+
+    <h2 class="section-title" id="featured-projects-heading">
+        Featured Analytics Projects
+    </h2>
+
+    <p class="section-description">
+        End-to-end case studies covering data auditing, ETL, dimensional modeling, SQL window functions,
+        DAX measures, and executive BI dashboards—built to turn raw operational data into budget and
+        workforce decisions.
+    </p>
+
+    <div class="case-study-stack">
+
+        <!-- =========================================================
+             PROJECT 1: MARKETING CAMPAIGN PERFORMANCE ANALYSIS
+        ========================================================== -->
+        <article class="case-study-card" id="project-marketing">
+            <div class="case-study-header">
+                <div>
+                    <span class="case-kicker">PostgreSQL • SQL • Power BI</span>
+                    <h3>Marketing Campaign Performance Analysis</h3>
+                    <p class="case-role">End-to-End Marketing Analytics • Data Validation, KPI Design &amp; BI Reporting</p>
+                </div>
+                <div class="case-actions">
+                    <a href="projects.html#marketing-campaign" class="case-btn case-btn-primary">Full Case Study</a>
+                    <a href="https://github.com/SelectFromEddy" target="_blank" rel="noopener" class="case-btn case-btn-ghost">
+                        GitHub (Add Repo Link)
+                    </a>
+                </div>
+            </div>
+
+            <div class="case-media">
+                <button type="button"
+                        class="case-image-trigger"
+                        data-lightbox-src="assets/marketing-dashboard.png"
+                        data-lightbox-caption="Marketing Campaign Performance Analysis — Power BI Dashboard ($240.7M Profit, $43.46M Spend, 7.52x ROAS)">
+                    <img src="assets/marketing-dashboard.png"
+                         alt="Power BI dashboard showing Marketing Campaign Performance Analysis with KPIs and charts for profit by platform, ROAS by objective, and CPA by platform">
+                    <span class="case-zoom-hint">Click to expand dashboard</span>
+                </button>
+            </div>
+
+            <div class="case-kpi-strip">
+                <div class="case-kpi">
+                    <span class="kpi-value">$240.7M</span>
+                    <span class="kpi-label">Total Profit</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">$43.46M</span>
+                    <span class="kpi-label">Ad Spend</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">7.52x</span>
+                    <span class="kpi-label">Avg ROAS</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">$190.90</span>
+                    <span class="kpi-label">Avg CPA</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">655K+</span>
+                    <span class="kpi-label">Conversions</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">$5.54</span>
+                    <span class="kpi-label">Profit / $1 Spent</span>
+                </div>
+            </div>
+
+            <p class="case-summary">
+                Audited and analyzed multi-channel digital advertising performance across Google Ads, Facebook,
+                TikTok, Instagram, LinkedIn, and Twitter. Evaluated whether spend produced profitable outcomes,
+                which channels drove scale vs. unit efficiency, and where to reallocate future budget.
+            </p>
+
+            <div class="case-columns">
+                <div class="case-box">
+                    <h4>Key Findings &amp; Channel Breakdown</h4>
+                    <ul>
+                        <li><strong>Scale Leaders:</strong> Google Ads led profit at ~$80M (~33% share); Google Ads + Facebook drove nearly 60% of total profit.</li>
+                        <li><strong>Objective ROI:</strong> Conversion campaigns hit 9.20x avg ROAS (~2.3x Brand Awareness).</li>
+                        <li><strong>Acquisition Cost:</strong> Facebook had the lowest CPA (~$118) vs. LinkedIn’s highest (~$379).</li>
+                        <li><strong>Profit Efficiency:</strong> TikTok led at ~$10.18 profit per $1 spent, ahead of Facebook (~$9.39)—proving scale &ne; efficiency.</li>
+                    </ul>
+                </div>
+
+                <div class="case-box">
+                    <h4>Technical Process &amp; Recommendations</h4>
+                    <ul>
+                        <li><strong>Data Audit:</strong> Validated row counts, dimensions, nulls, duplicates, and KPI math.</li>
+                        <li><strong>SQL &amp; BI:</strong> Built queries for ROAS, CPA, profit efficiency, and budget shifts; paired with <code>Data_Audit.sql</code> &amp; <code>Business_Analysis.sql</code>.</li>
+                        <li><strong>Action Plan:</strong> Protect Google Ads scale, grow Conversion budgets, keep Facebook for low-CPA acquisition, and test scaling TikTok while auditing laggards.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <details class="case-details">
+                <summary>View 5 Business Questions, Stack &amp; Deliverables</summary>
+                <div class="case-details-body">
+                    <ol class="case-questions">
+                        <li>Is advertising investment generating profitable business outcomes?</li>
+                        <li>Which advertising platforms generate the greatest business value?</li>
+                        <li>Which campaign objectives generate the strongest return on investment?</li>
+                        <li>Which advertising platforms acquire customers most efficiently?</li>
+                        <li>Which platforms generate the strongest profit efficiency per advertising dollar spent?</li>
+                    </ol>
+                    <p class="case-meta-line">
+                        <strong>Stack:</strong> PostgreSQL, SQL, Power BI &nbsp;|&nbsp;
+                        <strong>Skills:</strong> Data Validation, Cleaning, Auditing, KPI Development, ROI &amp; Budget Allocation, Executive Storytelling
+                    </p>
+                </div>
+            </details>
+        </article>
+
+        <!-- =========================================================
+             PROJECT 2: U.S. EMPLOYMENT TRENDS & INDUSTRY GROWTH
+        ========================================================== -->
+        <article class="case-study-card" id="project-employment">
+            <div class="case-study-header">
+                <div>
+                    <span class="case-kicker">SQL Server • Star Schema • Window Functions • Tableau</span>
+                    <h3>U.S. Employment Trends &amp; Industry Growth Analysis</h3>
+                    <p class="case-role">Sole Analyst • ETL, Dimensional Modeling, Advanced SQL &amp; Tableau Public</p>
+                </div>
+                <div class="case-actions">
+                    <a href="https://public.tableau.com/app/profile/eduardo.santiago3212/viz/Employmentdashboard_17785513107330/Dashboard"
+                       target="_blank" rel="noopener" class="case-btn case-btn-primary">
+                        Live Tableau Dashboard
+                    </a>
+                    <a href="https://github.com/SelectFromEddy/U.S.-Employment-Trends-Industry-Growth-Analysis-SQL-Tableau-"
+                       target="_blank" rel="noopener" class="case-btn case-btn-ghost">
+                        GitHub Repo
+                    </a>
+                </div>
+            </div>
+
+            <div class="case-media">
+                <button type="button"
+                        class="case-image-trigger"
+                        data-lightbox-src="assets/employment-dashboard.png"
+                        data-lightbox-caption="U.S. Employment Trends & Industry Growth Analysis (2024–2025) — Tableau Public Dashboard">
+                    <img src="assets/employment-dashboard.png"
+                         alt="Tableau dashboard showing U.S. Industry Employment Trends from 2024 to 2025 with monthly employment, growth, volatility, and industry share">
+                    <span class="case-zoom-hint">Click to expand dashboard</span>
+                </button>
+            </div>
+
+            <div class="case-kpi-strip">
+                <div class="case-kpi">
+                    <span class="kpi-value">13.87M</span>
+                    <span class="kpi-label">Avg Monthly Emp.</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">+0.49%</span>
+                    <span class="kpi-label">Avg Industry Growth</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">0.15%</span>
+                    <span class="kpi-label">MoM Volatility</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">~21.0%</span>
+                    <span class="kpi-label">Health Care Share</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">+3.5%</span>
+                    <span class="kpi-label">Health Care YoY</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">-2.1%</span>
+                    <span class="kpi-label">Information YoY</span>
+                </div>
+            </div>
+
+            <p class="case-summary">
+                Transformed benchmark-revised U.S. Bureau of Labor Statistics (BLS) CES data (2024–2025) across
+                8 major sectors—Health Care &amp; Social Assistance, Professional &amp; Business Services, Leisure
+                &amp; Hospitality, Retail Trade, Manufacturing, Financial Activities, Construction, and Information.
+            </p>
+
+            <div class="case-columns">
+                <div class="case-box">
+                    <h4>Key Findings &amp; Labor Dynamics</h4>
+                    <ul>
+                        <li><strong>Growth Engine:</strong> Health Care &amp; Social Assistance led with ~21.0% share and +3.5% YoY growth.</li>
+                        <li><strong>Concentration:</strong> Over 41% of employment sat in two sectors (Health Care &amp; Professional/Business Services).</li>
+                        <li><strong>Contractions:</strong> Information fell 2.1% and Manufacturing fell 1.2%.</li>
+                        <li><strong>Seasonality:</strong> Construction, Retail Trade, and Leisure &amp; Hospitality showed the sharpest recurring swings.</li>
+                    </ul>
+                </div>
+
+                <div class="case-box">
+                    <h4>ETL, Star Schema &amp; SQL Engineering</h4>
+                    <ul>
+                        <li><strong>Schema:</strong> <code>fact_employment</code> (<code>industry_id</code>, <code>date_id</code>, <code>employment</code>) joined to <code>dim_industry</code> and <code>dim_date</code>.</li>
+                        <li><strong>Analytics:</strong> CTEs with <code>LAG()</code> MoM/YoY deltas, 3-month moving averages, rankings, and <code>STDEV(mom_growth)</code> volatility.</li>
+                        <li><strong>Recommendations:</strong> Track Health Care as a leading indicator, separate seasonal hiring from secular shifts, and add macro covariates (CPI, GDP, unemployment).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <details class="case-details">
+                <summary>View SQL Window Function &amp; Volatility Pattern</summary>
+                <div class="case-details-body">
+                    <pre class="case-code"><code>WITH base_data AS (
+    SELECT i.industry_name, d.date, d.month, d.year, f.employment * 1000 AS employment
+    FROM fact_table AS f
+    JOIN dimindustry AS i ON i.industry_id = f.industry_id
+    JOIN dimDate AS d ON d.date_id = f.date_id
+),
+lagged AS (
+    SELECT *,
+           LAG(employment) OVER (PARTITION BY industry_name ORDER BY date) AS prev_month,
+           LAG(employment, 12) OVER (PARTITION BY industry_name ORDER BY date) AS prev_year
+    FROM base_data
+)
+SELECT industry_name, date,
+       (employment - prev_month) * 1.0 / NULLIF(prev_month, 0) AS mom_growth,
+       AVG(employment) OVER (PARTITION BY industry_name ORDER BY date ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg_3m
+FROM lagged
+WHERE industry_name &lt;&gt; 'Total nonfarm';</code></pre>
+                </div>
+            </details>
+        </article>
+
+        <!-- =========================================================
+             PROJECT 3: SBA 7(a) SMALL BUSINESS LENDING ANALYSIS
+        ========================================================== -->
+        <article class="case-study-card" id="project-sba">
+            <div class="case-study-header">
+                <div>
+                    <span class="case-kicker">Excel • Power Query • Power Pivot • DAX</span>
+                    <h3>SBA 7(a) Small Business Lending Analysis (2022–2025)</h3>
+                    <p class="case-role">Loan Risk, Geographic Concentration &amp; Job Impact Intelligence</p>
+                </div>
+                <div class="case-actions">
+                    <a href="projects.html#sba-lending" class="case-btn case-btn-primary">Full Case Study</a>
+                    <a href="https://github.com/SelectFromEddy" target="_blank" rel="noopener" class="case-btn case-btn-ghost">
+                        GitHub Repo
+                    </a>
+                </div>
+            </div>
+
+            <div class="case-media">
+                <button type="button"
+                        class="case-image-trigger"
+                        data-lightbox-src="assets/sba-dashboard.png"
+                        data-lightbox-caption="SBA 7(a) Lending Intelligence Dashboard (2022–2025) — Excel, Power Query, Power Pivot & DAX">
+                    <img src="assets/sba-dashboard.png"
+                         alt="Excel dashboard for SBA 7(a) Lending Intelligence showing total loans, loan assets, interest rate, charge-off rate, and state/industry breakdowns">
+                    <span class="case-zoom-hint">Click to expand dashboard</span>
+                </button>
+            </div>
+
+            <div class="case-kpi-strip">
+                <div class="case-kpi">
+                    <span class="kpi-value">253.4K</span>
+                    <span class="kpi-label">Total Loans</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">$121.6B</span>
+                    <span class="kpi-label">Loan Assets</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">480.0K</span>
+                    <span class="kpi-label">Avg Loan Size</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">9.77%</span>
+                    <span class="kpi-label">Avg Interest</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">0.30%</span>
+                    <span class="kpi-label">Charge-Off Rate</span>
+                </div>
+                <div class="case-kpi">
+                    <span class="kpi-value">~2.5M</span>
+                    <span class="kpi-label">Jobs Supported</span>
+                </div>
+            </div>
+
+            <p class="case-summary">
+                Modeled public SBA 7(a) lending records (2022–2025) using Power Query ETL, an Excel Data Model
+                (<code>Fact Loans</code> &rarr; <code>Dim_Date</code>), DAX measures, PivotTables, and interactive
+                slicers (Business Age, Loan Status, Fiscal Year, Approval Date, State, Industry).
+            </p>
+
+            <div class="case-columns">
+                <div class="case-box">
+                    <h4>Key Findings &amp; Risk Profile</h4>
+                    <ul>
+                        <li><strong>Growth &amp; Scale:</strong> Lending nearly doubled (2022–2025); CA led at ~$16B (13% of dollars, ~11.4% of loans).</li>
+                        <li><strong>Fastest Expansion:</strong> Hawaii recorded the strongest lending growth rate at 110%.</li>
+                        <li><strong>Top Sectors:</strong> Full-Service Restaurants (12K+ loans, 4.7% share); Hotels/Motels (~$7.4B).</li>
+                        <li><strong>Credit Risk:</strong> Overall charge-off rate stayed low at 0.30%, though tail risk spiked (e.g., Aluminum smelting at 71.5%; CA charge-offs ~$86.6M).</li>
+                    </ul>
+                </div>
+
+                <div class="case-box">
+                    <h4>Employment Impact &amp; Data Prep</h4>
+                    <ul>
+                        <li><strong>Workforce Lift:</strong> ~2.5M jobs supported (up ~66–68% across the study window; CA ~302K, Full-Service Restaurants 248K+).</li>
+                        <li><strong>Power Query:</strong> Standardized headers/types, filtered fiscal years, replaced anomalies, added Month/Quarter columns.</li>
+                        <li><strong>DAX Layer:</strong> Built <code>Total Loan Amount</code>, <code>Charge-Off Rate</code>, <code>Average Loan</code>, and <code>Jobs per $1M</code>.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <details class="case-details">
+                <summary>View DAX Measures &amp; Model Structure</summary>
+                <div class="case-details-body">
+                    <pre class="case-code"><code>Total Loan Amount   := SUM('Fact Loans'[Loan Amount])
+Total Loans         := COUNTROWS('Fact Loans')
+Average Loan        := AVERAGE('Fact Loans'[Loan Amount])
+Total Jobs Supported:= SUM('Fact Loans'[Jobs Supported])
+Charge-Off Rate     := DIVIDE([Total Charge-Off Amount], [Total Loan Amount])
+Jobs per $1M        := DIVIDE([Total Jobs Supported], [Total Loan Amount]) * 1000000</code></pre>
+                </div>
+            </details>
+        </article>
+
+    </div>
+
+    <!-- Lightbox Modal for full-screen dashboard inspection -->
+    <div class="case-lightbox" id="caseLightbox" role="dialog" aria-modal="true" aria-label="Dashboard preview" hidden>
+        <button type="button" class="case-lightbox-close" id="caseLightboxClose" aria-label="Close preview">&times;</button>
+        <img id="caseLightboxImg" src="" alt="">
+        <p id="caseLightboxCaption"></p>
+    </div>
+
+</section>
+
+<script>
+(function () {
+    const lightbox = document.getElementById('caseLightbox');
+    const img = document.getElementById('caseLightboxImg');
+    const caption = document.getElementById('caseLightboxCaption');
+    const closeBtn = document.getElementById('caseLightboxClose');
+    if (!lightbox || !img || !caption || !closeBtn) return;
+
+    document.querySelectorAll('.case-image-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+            img.src = btn.dataset.lightboxSrc;
+            img.alt = btn.dataset.lightboxCaption || 'Dashboard preview';
+            caption.textContent = btn.dataset.lightboxCaption || '';
+            lightbox.hidden = false;
+            document.body.style.overflow = 'hidden';
+        });
+    });
+
+    const closeLightbox = () => {
+        lightbox.hidden = true;
+        img.src = '';
+        document.body.style.overflow = '';
+    };
+
+    closeBtn.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
+})();
+</script>
+
 <section class="home-section">
 
     <h2 class="section-title">
